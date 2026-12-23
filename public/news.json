@@ -1,88 +1,76 @@
 {
-  "lastUpdate": "2026-12-23T07:57:56.187052",
+  "lastUpdate": "2026-12-23T15:21:12.099080",
   "items": [
     {
-      "title": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
+      "title": "국회 행진한 시작한 5천명 대학생·시민…“조희대 개인 옹호 아닌 삼권분립 문제” - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVjdrS0pSZ2ltQ3kyWGhlY0hJT3pZampFZHc1UVhkWmpIR3hRX080bmlDUm1obnF5Z1BTWWtIVk1MeFlmZTA5MVE4dTc1aDhWNHp2OEQ4QmtwWThkeE4wbXk5OWJIdC1DVHhCMXBpa0ROdw?oc=5",
+      "source": "한겨레",
+      "pubDate": "Wed, 23 Dec 2026 11:59:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "국회 행진한 시작한 5천명 대학생·시민…“조희대 개인 옹호 아닌 삼권분립 문제” - 한겨레",
+        "en": "국회 행진한 시작한 5천명 대학생·시민…“조희대 개인 옹호 아닌 삼권분립 문제” - 한겨레",
+        "zh": "국회 행진한 시작한 5천명 대학생·시민…“조희대 개인 옹호 아닌 삼권분립 문제” - 한겨레"
+      }
+    },
+    {
+      "title": "'대학생 국회 행진'에 잔뜩 몸 낮춘 與…집회 불참·입단속 당부(종합) - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fbkZyWjA3cmdXLUZGcVd1U183RWFESDRfTFZWcG94ek0yakpfU2xqVnQ5YjVQYnJjTGppR25NR0R5amNrTFJUOVFUMFM1Y0pnbnhCSVJOMkk4dTjSAWBBVV95cUxNWkNiVGJsZ1o1Z2ZGR21FUnZFQzRYenQwT2x1VmFoYlFMQXVfUnUxUHNQODlPTk50TGE0cWhmQl96Q2o4alljYWZRTWZ5LTFJWWhLa0Nybm5kb0xxYzVhTmI?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Wed, 23 Dec 2026 08:46:10 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "'대학생 국회 행진'에 잔뜩 몸 낮춘 與…집회 불참·입단속 당부(종합) - 연합뉴스",
+        "en": "'대학생 국회 행진'에 잔뜩 몸 낮춘 與…집회 불참·입단속 당부(종합) - 연합뉴스",
+        "zh": "'대학생 국회 행진'에 잔뜩 몸 낮춘 與…집회 불참·입단속 당부(종합) - 연합뉴스"
+      }
+    },
+    {
+      "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
+      "source": "한겨레",
+      "pubDate": "Wed, 23 Dec 2026 12:11:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+        "en": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
+        "zh": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레"
+      }
+    },
+    {
+      "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5",
       "source": "조선일보",
-      "pubDate": "Wed, 23 Dec 2026 06:25:00 GMT",
+      "pubDate": "Wed, 23 Dec 2026 08:50:00 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "summaries": {
-        "ko": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
-        "en": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
-        "zh": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보"
+        "ko": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
+        "en": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보",
+        "zh": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다 - 조선일보"
       }
     },
     {
-      "title": "로이터 \"한국 학생운동, 역사적 고비마다 핵심 역할\" - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSHQycFdfeklOeFRINkZ0YkVCUFFrMDFyZk5YLVMzWmk2ZWhQdVJIVEhNLUhQdEtTTTN4dG1nZXpIeXI5NGIyenFYaEozYXBJOU5EbFFUd0NmUVJvamZCUXM2LXBQRTNDMVhodnlrbktWbEVHX19hZmNBbXlVN0ExVmNHVGdqVDdPd243aVZzM0R6LTcyUFlwdFpfSkI3UQ?oc=5",
-      "source": "조선일보",
-      "pubDate": "Wed, 23 Dec 2026 07:12:00 GMT",
+      "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
+      "source": "경향신문",
+      "pubDate": "Wed, 23 Dec 2026 07:59:00 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "summaries": {
-        "ko": "로이터 \"한국 학생운동, 역사적 고비마다 핵심 역할\" - 조선일보",
-        "en": "로이터 \"한국 학생운동, 역사적 고비마다 핵심 역할\" - 조선일보",
-        "zh": "로이터 \"한국 학생운동, 역사적 고비마다 핵심 역할\" - 조선일보"
+        "ko": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
+        "en": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문",
+        "zh": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다” - 경향신문"
       }
     },
     {
-      "title": "최고위원 박탈당한 최민희‥친청계 \"그다음은 정청래·한민수냐\" - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xcEN4R1JSRTVtWGt2TWNuSG1yalItTzNuQ2c1VUk2a0d6eFpQeFo3dzhvNm1IelZhWTByTm5YaXc3S0dWT25VWDc0S1pfREVqWndta0hiUVBBOUJkUFFwZTduQXJVek5KTER3VWJ4R3JFRlhwNzUtcGJ30gF6QVVfeXFMTjRCZnFWYnVtTU5lR2U5UGlEbVctLWRBWHZYazFLNTF0d2VvbWVXWG5KZzdlN3BVbFExUnJhdmMtNDUxNjUwazVDN00tLTNzYWlOU3g1d1hEckFBSXd5RFNxOEFIMUZobjZnb1BxbW9kMUxDMk9KUE81OHc?oc=5",
+      "title": "전국 교수·연구자 5백여 명 \"조희대 대법원장 정년 전 파면해야\" - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00VXVtVnpPZUNUM2VpX0J1YTFicHNoLXE1QmJXY2dvbHlnMTk3SjFWX0dxMjhqWDYtSFpqNWNNaFFVREQ1ODNpWHp6VXdDdGRPcmg4Q0FMNE1KWGNqelIzWFdPSVRKeWs3eUNvN1JaV3VwVkxVb1RLTNIBeEFVX3lxTE50bnU5Nk5PV21kREdqemtBc25UM2pfZGRXYy00YXdybkkzLWFudmx4SlVseHRKdzJOMFdDV0RMdHVfZlRtWkQ0ZlBudU03X0d6TVY5c3hNN05URFF3ZmtZX0dJUlpXbV9DRUNJUUlWWk5JTlZLSzVUWg?oc=5",
       "source": "MBC 뉴스",
-      "pubDate": "Wed, 23 Dec 2026 02:28:28 GMT",
+      "pubDate": "Wed, 23 Dec 2026 04:30:22 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "summaries": {
-        "ko": "최고위원 박탈당한 최민희‥친청계 \"그다음은 정청래·한민수냐\" - MBC 뉴스",
-        "en": "최고위원 박탈당한 최민희‥친청계 \"그다음은 정청래·한민수냐\" - MBC 뉴스",
-        "zh": "최고위원 박탈당한 최민희‥친청계 \"그다음은 정청래·한민수냐\" - MBC 뉴스"
-      }
-    },
-    {
-      "title": "조희대 쪽 “대법관 5명 증인 세우는 나라 없어” 탄핵 각하 주장 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GSWhtRWVYeVYyWG9yLVlZYWdVMl9SRlRHVWo5d09aQU9PNXNUbHVwTE1FMzRLWXZZMEViYlBKeVE3SnAwVUw3aXdDbHZpYkFrVUluVGhJOWhnWW9WbUFUR0xkUUQ0LWJrd1gzRlZSbWxXUQ?oc=5",
-      "source": "한겨레",
-      "pubDate": "Wed, 23 Dec 2026 01:34:00 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "조희대 쪽 “대법관 5명 증인 세우는 나라 없어” 탄핵 각하 주장 - 한겨레",
-        "en": "조희대 쪽 “대법관 5명 증인 세우는 나라 없어” 탄핵 각하 주장 - 한겨레",
-        "zh": "조희대 쪽 “대법관 5명 증인 세우는 나라 없어” 탄핵 각하 주장 - 한겨레"
-      }
-    },
-    {
-      "title": "국민의힘 \"본회의 남은 8개 법안, 모두 무제한토론 진행할 것\" - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1b1lQeGlHYUNkalVLYUJRYngyY1R4RWRsZzJaTHpybmI5ODdNOTd3ZklCNktyRWhabmJUUFhHeTQzd25UN2N6Y0dGeFdhd3hqLUdXU1R5dE9Eb2QteXVvM1k5SUR4VEl5QmJsN0xCczgwUEdBRC1XU1N30gF6QVVfeXFMTmZwcmhZRWJmMFR0dVhUVENoODNoNnNZUFZDRDY4ZFpIaEhsSllfNkxKTlQ3V3dqRWtFdXdkWG0yOE9Uc0xNakU3aHBZNnVOUTRmWXA2NGJBQVY5dVJPTXB2enhTbk1ZajRyVEdCejliTlZOM3Y4M0xqLXc?oc=5",
-      "source": "MBC 뉴스",
-      "pubDate": "Wed, 23 Dec 2026 02:37:20 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "국민의힘 \"본회의 남은 8개 법안, 모두 무제한토론 진행할 것\" - MBC 뉴스",
-        "en": "국민의힘 \"본회의 남은 8개 법안, 모두 무제한토론 진행할 것\" - MBC 뉴스",
-        "zh": "국민의힘 \"본회의 남은 8개 법안, 모두 무제한토론 진행할 것\" - MBC 뉴스"
-      }
-    },
-    {
-      "title": "“까마득한 후배가” vs “대통령도 안 원할 것”…李 지지자, 중앙대에 항의전화에 시끌 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ld21CZlVjMDQ1NVVKS2N1QlFvandNTjhiRVg1ZUI3RGtaUC11ZG5FOUR1dzdMRUoyOFRNTHlSOTd1dmtTXzJMRjlYUXhmSGhiVWM4aw?oc=5",
-      "source": "매일경제",
-      "pubDate": "Tue, 22 Dec 2026 23:11:35 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "“까마득한 후배가” vs “대통령도 안 원할 것”…李 지지자, 중앙대에 항의전화에 시끌 - 매일경제",
-        "en": "“까마득한 후배가” vs “대통령도 안 원할 것”…李 지지자, 중앙대에 항의전화에 시끌 - 매일경제",
-        "zh": "“까마득한 후배가” vs “대통령도 안 원할 것”…李 지지자, 중앙대에 항의전화에 시끌 - 매일경제"
-      }
-    },
-    {
-      "title": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방 이전(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GNC1CWVdwdUx4TXFxb29fc2MtN0ZoUjFaQ2lQRHc3a3B4aGlsakJZU0JueHdlZmViZTNTRGFBWWxpMkJPaS16N01uVk11TnBtaWY1YjVWaHVYR03SAWBBVV95cUxNbDVvQXRNZXBKT3JEOGFMMExZNV95X1luVlY1MW53SU40RDBrcjZPaXBaNk5ZamZwbVlDZWhHVGZkTXV2ajRVSV9xU2NsV01VNzkxSjBRREtlS1hWS2J2OXQ?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Wed, 23 Dec 2026 02:55:31 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방 이전(종합) - 연합뉴스",
-        "en": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방 이전(종합) - 연합뉴스",
-        "zh": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방 이전(종합) - 연합뉴스"
+        "ko": "전국 교수·연구자 5백여 명 \"조희대 대법원장 정년 전 파면해야\" - MBC 뉴스",
+        "en": "전국 교수·연구자 5백여 명 \"조희대 대법원장 정년 전 파면해야\" - MBC 뉴스",
+        "zh": "전국 교수·연구자 5백여 명 \"조희대 대법원장 정년 전 파면해야\" - MBC 뉴스"
       }
     },
     {
@@ -98,18 +86,6 @@
       }
     },
     {
-      "title": "[단독] ‘한동훈 당원게시판’ 가족外 3개 계정…경찰 실사용자 확인 나서 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zaWdHOVBLcEpudEZRUTFHa2tpM0ZqVkFtQmVFY0UxREYybWNNajBlOVdYazNuNXY4ancyc09pU1VLQlNoU0JJTWpsQWUxNHhkVzNOeTV3?oc=5",
-      "source": "매일경제",
-      "pubDate": "Wed, 23 Dec 2026 01:26:35 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "[단독] ‘한동훈 당원게시판’ 가족外 3개 계정…경찰 실사용자 확인 나서 - 매일경제",
-        "en": "[단독] ‘한동훈 당원게시판’ 가족外 3개 계정…경찰 실사용자 확인 나서 - 매일경제",
-        "zh": "[단독] ‘한동훈 당원게시판’ 가족外 3개 계정…경찰 실사용자 확인 나서 - 매일경제"
-      }
-    },
-    {
       "title": "경북도, 2차 공공기관 이전으로 지역 성장의 새로운 성장엔진 확보 - 데일리대구경북뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaNExlazNOcTBOdFI1TWFzZjNzTGRDV3RDaGhBTGdodFFiOEVUM1phZU1KZDFHSGkyVnNRd3JDYklzS205NE02VWV2YnQ3b2NSTzdCRG9FTGZkNjF2MVREdkF1U1dZQQ?oc=5",
       "source": "데일리대구경북뉴스",
@@ -122,15 +98,27 @@
       }
     },
     {
-      "title": "[속보] 서울중앙지법 판사들 \"초유의 대법원장 탄핵·직무정지 깊은 우려·유감\"",
-      "link": "https://www.yonhapnewstv.co.kr/news/AKR202612231653592Qu",
-      "source": "Breaking News",
-      "pubDate": "Wed, 23 Dec 2026 16:53:59 +0900",
-      "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261223/AKR202612231653592Qu_01_i.jpg",
+      "title": "이 대통령, 서귀포 ‘호우·우박 피해’ 3개 읍·면 특별재난지역 선포 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02OFFXNEJtNG9uTUZObHZEQWpFVHRVMGM3ajBCUTZPVTFtRVJrVzRBOTJfZ0RTMGlFSmg2SFdqZG1Ja21ybDNHRjZiTjhKbmU4VFBKOVI1R2pqOG9pbFUxNG1fUDRUZVM2dl8w?oc=5",
+      "source": "한겨레",
+      "pubDate": "Wed, 23 Dec 2026 10:19:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "summaries": {
-        "ko": "서울중앙지법 판사들이 전체판사회의를 열어 초유의 대법원장 탄핵 및 직무정지 사태에 대해 깊은 우려와 유감을 표명했다.",
-        "en": "Judges at the Seoul Central District Court held a full meeting and expressed deep concern and regret over the unprecedented impeachment and suspension of the Chief Justice.",
-        "zh": "首尔中央地方法院法官召开全体法官会议，对前所未有的最高法院院长弹劾及职务暂停事件表示深切关注和遗憾。"
+        "ko": "이 대통령, 서귀포 ‘호우·우박 피해’ 3개 읍·면 특별재난지역 선포 - 한겨레",
+        "en": "이 대통령, 서귀포 ‘호우·우박 피해’ 3개 읍·면 특별재난지역 선포 - 한겨레",
+        "zh": "이 대통령, 서귀포 ‘호우·우박 피해’ 3개 읍·면 특별재난지역 선포 - 한겨레"
+      }
+    },
+    {
+      "title": "與 \"대화 기다릴 것\"…野 \"용기·연대에 경의\"",
+      "link": "https://www.yonhapnewstv.co.kr/news/MYH202612240005596kC",
+      "source": "Breaking News",
+      "pubDate": "Thu, 24 Dec 2026 00:06:00 +0900",
+      "image": "https://media.yonhapnewstv.co.kr/article/MYH/20261223/MYH202612240005596kC.jpg",
+      "summaries": {
+        "ko": "여야는 비상계엄 2년 만에 열린 대학생 총궐기 집회를 예의주시하며, 더불어민주당은 대화를 기다리겠다고 밝혔고 국민의힘은 학생들의 연대에 경의를 표하며 대통령의 입장 표명을 촉구했습니다.",
+        "en": "Ruling and opposition parties closely monitored the university students' general mobilization rally held two years after emergency martial law, with the Democratic Party expressing willingness to wait for dialogue and the People Power Party praising the students' solidarity while urging the president to state his position.",
+        "zh": "朝野密切关注在紧急戒严两年后举行的大学生总动员集会，共同民主党表示将等待对话，而国民力量党则对学生的团结表示敬意，并敦促总统表明立场。"
       }
     }
   ]
