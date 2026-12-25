@@ -1,59 +1,107 @@
 {
-  "lastUpdate": "2026-12-25T00:04:02.403220",
+  "lastUpdate": "2026-12-25T05:44:28.091391",
   "items": [
     {
-      "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5",
+      "title": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\" - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WQU4xSTJsSWZ3a1QybDJOWTZGS3plcVhUSmVocDJFSzhqVFlMWDd3RUVZRFJQTlc5dzFCaF9odkxpTHQ1SlE0aTJnamVwdV9NTTQ4TmtiS04zMUZLLWZXMnlrX1otbmRXX2FiY2xCRmc3QVJLczVzRHpR0gF6QVVfeXFMT0RWX0RTOXNudEg0ZkZDLVFVTThqeWFzQlhCSFlzMlNHcnlVQWtic1A4SGgtc2dPZmVoMlowZy1PN3I1djNycFJxMGJPWXVjLU9RdlEzUnBnQVpnT0lFYjFZdWhUWFdja2xiSm5KdUx5VFY2WlNZcWptZmc?oc=5",
+      "source": "MBC 뉴스",
+      "pubDate": "Fri, 25 Dec 2026 01:49:18 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\" - MBC 뉴스",
+        "en": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\" - MBC 뉴스",
+        "zh": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\" - MBC 뉴스"
+      }
+    },
+    {
+      "title": "외출했다 화들짝 놀란 성탄절 연휴 강추위···한파 재난 위기경보 ‘주의’로 격상 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wWkhpNm1yS2x3XzFkT1ZBc0JFZWZheTVURlJwcl9adjhIOWJBT09GVjNqTDliWmJJYXRWR2x6NHpvc2lFWUhBLVJBMWpRZkxsWThDZHV3Q1RKUdIBX0FVX3lxTFBhRGVrbG5ubDhkbHZJZVBqRi00bUdsUGF2cEh2ZUxDTFRPbmdZaEVKM09Oby01YkFyWUlIUXBfQmJwcVFRV1JJQjNqdlpMUDBCalJvc3pQLTJMUXNHQ09V?oc=5",
       "source": "경향신문",
-      "pubDate": "Thu, 24 Dec 2026 21:00:00 GMT",
+      "pubDate": "Fri, 25 Dec 2026 04:00:00 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "summaries": {
-        "ko": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
-        "en": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문",
-        "zh": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유 - 경향신문"
+        "ko": "외출했다 화들짝 놀란 성탄절 연휴 강추위···한파 재난 위기경보 ‘주의’로 격상 - 경향신문",
+        "en": "외출했다 화들짝 놀란 성탄절 연휴 강추위···한파 재난 위기경보 ‘주의’로 격상 - 경향신문",
+        "zh": "외출했다 화들짝 놀란 성탄절 연휴 강추위···한파 재난 위기경보 ‘주의’로 격상 - 경향신문"
       }
     },
     {
-      "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
-      "source": "한겨레",
-      "pubDate": "Thu, 24 Dec 2026 13:14:00 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-        "en": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
-        "zh": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레"
-      }
-    },
-    {
-      "title": "제주도의회 긴급 의원총회...\"공공기관 이전, 전면 재검토하라\" - 헤드라인제주",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zQlNlY0tmY2pad3hzaE5Oc3hqQXRMenBuZllyY3MwaFVRdVVZNEltRVZsdGxqVVNNWl9nUXNXUGxCa2RtZUZIZ043a3c5QmlfOHJ3bWxCQk1CS2V2cDB2Nm9HcXZOWkxFaEo5d1NJblZWM00?oc=5",
-      "source": "헤드라인제주",
-      "pubDate": "Thu, 24 Dec 2026 02:26:09 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "제주도의회 긴급 의원총회...\"공공기관 이전, 전면 재검토하라\" - 헤드라인제주",
-        "en": "제주도의회 긴급 의원총회...\"공공기관 이전, 전면 재검토하라\" - 헤드라인제주",
-        "zh": "제주도의회 긴급 의원총회...\"공공기관 이전, 전면 재검토하라\" - 헤드라인제주"
-      }
-    },
-    {
-      "title": "배현진 ‘당원권 정지’ 무효 판결… 장동혁의 징계 정치, 법원서 스톱 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVJyd2FxZ2gwRUZHa3R3a2s0czJubThkRENGb0hobmRsYW1XRm9pSjU1Uzd5ZGNIelZhZnQ5WTd2NHFrQ2NDanpxaURJdTVleE1keHVPMlBFUldSLUdBaDNjSklYUHdNQ1pzUXlKc3FhVUwtdjBaZUs4aXNMREhSR0FJa2dNZw?oc=5",
+      "title": "택시비 요청하자 1분 만에 송금... 후배들은 밤샘 총회, 선배들은 밤샘 후원 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1doaTlnU2kxWEJ0MmlYZ21JVnZveFdIYkw3WEwtUG55OFZFZmtrTGxmczBERnJkSUdwd3d2TmY5anpMRzZNcndXX1hfcElnTl9GU0JlUFRhMzRuMnRwRVVpRlBnME5ObUtFN3hFZHZpTUVNR3FQUkkwdFQxM3dTV3VxeWd4aTRPcmVOandKRWo?oc=5",
       "source": "조선일보",
-      "pubDate": "Thu, 24 Dec 2026 15:37:00 GMT",
+      "pubDate": "Thu, 24 Dec 2026 22:03:27 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "summaries": {
-        "ko": "배현진 ‘당원권 정지’ 무효 판결… 장동혁의 징계 정치, 법원서 스톱 - 조선일보",
-        "en": "배현진 ‘당원권 정지’ 무효 판결… 장동혁의 징계 정치, 법원서 스톱 - 조선일보",
-        "zh": "배현진 ‘당원권 정지’ 무효 판결… 장동혁의 징계 정치, 법원서 스톱 - 조선일보"
+        "ko": "택시비 요청하자 1분 만에 송금... 후배들은 밤샘 총회, 선배들은 밤샘 후원 - 조선일보",
+        "en": "택시비 요청하자 1분 만에 송금... 후배들은 밤샘 총회, 선배들은 밤샘 후원 - 조선일보",
+        "zh": "택시비 요청하자 1분 만에 송금... 후배들은 밤샘 총회, 선배들은 밤샘 후원 - 조선일보"
+      }
+    },
+    {
+      "title": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어” - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tdmVDdFBySGtreEpsazJERm5CNmROZWpXOW93WFRuV214dDZ6MUpTMFRQZzNfV1BRWWZaMi1jbzJncFVFd0M5c2xaWUVmV2tySHZuZHp4d0xuWjhLLWtXZ09rVURSZ1hfSWc?oc=5",
+      "source": "한겨레",
+      "pubDate": "Fri, 25 Dec 2026 02:22:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어” - 한겨레",
+        "en": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어” - 한겨레",
+        "zh": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어” - 한겨레"
+      }
+    },
+    {
+      "title": "최장집 등 정치학자 112명 “국회, 대법원장 탄핵 소추 재논의하라” - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LT3o0VjBqNV9CTE43OGRRbGNWdGVCelhzSnVnZUM0VFlCenlqOGRScXY5cVcxWWd3ME5rdnd3S3BoRlhzbG84TnA3RVBjVFNobVUwTkRXLW5Dd9IBX0FVX3lxTE9heUZJUGRxN1ZfWkYtZ1pnQmdJMC01MGYzYXZkemZOS1pXdGxjdWVoMWhUMW1DOXoyNWNiZVJfLW00VWliT3ZieldqNHRaRTZLbVN5NHBxRGtHaEEwc2NJ?oc=5",
+      "source": "경향신문",
+      "pubDate": "Fri, 25 Dec 2026 05:16:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "최장집 등 정치학자 112명 “국회, 대법원장 탄핵 소추 재논의하라” - 경향신문",
+        "en": "최장집 등 정치학자 112명 “국회, 대법원장 탄핵 소추 재논의하라” - 경향신문",
+        "zh": "최장집 등 정치학자 112명 “국회, 대법원장 탄핵 소추 재논의하라” - 경향신문"
+      }
+    },
+    {
+      "title": "“민주당 성찰 못하면 무능-무책임”… 與 86세대 의원들의 자성 목소리 - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hM1FHT0pkVWlyeU5wcTBHUXh4NWZQc1cwRmlELXpOX3ZtcFdTVDRBYnNRWXFGZnMxUWlBSy0tdkVjT2ZBMTJiZnZfR09YQlJWZTJjMHhkQmhHeVNjZWl0VUczUWotVm1Ia1dsZ1dtRkh5UDVRRm5Z0gFmQVVfeXFMTndHcFdUNkRHdnFtYS15S1ZobXB2eE4xMzRfLW9TZWV3Vm10N3dTcUVLX3JhV1dZdjBEb05ZeEkyWHlPZTA2Z3NqbWFzeHhLTThleHZwMnJ5dHBjMUtseXhXOWZqQ0xB?oc=5",
+      "source": "동아일보",
+      "pubDate": "Thu, 24 Dec 2026 16:40:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "“민주당 성찰 못하면 무능-무책임”… 與 86세대 의원들의 자성 목소리 - 동아일보",
+        "en": "“민주당 성찰 못하면 무능-무책임”… 與 86세대 의원들의 자성 목소리 - 동아일보",
+        "zh": "“민주당 성찰 못하면 무능-무책임”… 與 86세대 의원들의 자성 목소리 - 동아일보"
+      }
+    },
+    {
+      "title": "‘AI 커닝’ 검증 대상 8901명 추렸는데…‘의심’ 넘어 ‘입증’ 어떻게 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oWEgxa29DQURKYW5Nd1k0b0x0eW1NaXFIaEVlekZOU0tReFRfLURxTzNfRWx0UDFLa09qYXQwU3hWY3Z4SGtvZXM2VlRmX2pkUm5RUkVVX3ZvZ9IBX0FVX3lxTE5XWl9hUWg5R3lvRVRDRG1peUQ1WnNkSVJya2xWZHdWb2lCSFBsZzVPTU5ickJJUVhSU3RHemU4WnFpRGxRa2pqdjdRemJvVEoxMWpRRDZZREloMmdQZVY4?oc=5",
+      "source": "경향신문",
+      "pubDate": "Fri, 25 Dec 2026 02:21:00 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "‘AI 커닝’ 검증 대상 8901명 추렸는데…‘의심’ 넘어 ‘입증’ 어떻게 - 경향신문",
+        "en": "‘AI 커닝’ 검증 대상 8901명 추렸는데…‘의심’ 넘어 ‘입증’ 어떻게 - 경향신문",
+        "zh": "‘AI 커닝’ 검증 대상 8901명 추렸는데…‘의심’ 넘어 ‘입증’ 어떻게 - 경향신문"
+      }
+    },
+    {
+      "title": "진도 해상서 화물선 충돌‥벙커C유 유출에 방제 3단계 발령 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRDlMdlBuM2dNeVVtaE0wNFpDYlh6U3BHeWRIRkRLRkRiUzEtNmRDYVMzRU5PYjFGbmQ1ZWplWXpCZjJuX1hadGpsREJtcU9Jd2J3S1ZtWER6aVNUUVZDRWczQ2NtXzJGcG1RdXFYdnN0cG0tSkxBVtIBeEFVX3lxTFBzYkZrazRTWmlacTJuQTlxd0JXdVFJVVhXMWEzX09qTVptNlhKdXVjdTAtV0tnam1kN0I0WW5NcFB1M09CdVVDd19XQkJlQnBlTlA4d2h6NzJNOVVueDBsdEJnazF1X2JYbGh6SllsQUFmN3cxV0E2QQ?oc=5",
+      "source": "MBC 뉴스",
+      "pubDate": "Fri, 25 Dec 2026 02:25:32 GMT",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "summaries": {
+        "ko": "진도 해상서 화물선 충돌‥벙커C유 유출에 방제 3단계 발령 - MBC 뉴스",
+        "en": "진도 해상서 화물선 충돌‥벙커C유 유출에 방제 3단계 발령 - MBC 뉴스",
+        "zh": "진도 해상서 화물선 충돌‥벙커C유 유출에 방제 3단계 발령 - MBC 뉴스"
       }
     },
     {
       "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
       "source": "한겨레",
-      "pubDate": "Thu, 24 Dec 2026 13:13:00 GMT",
+      "pubDate": "Fri, 25 Dec 2026 00:08:00 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "summaries": {
         "ko": "멀어지는 민심…대통령의 ‘위태로운 침묵’ - 한겨레",
@@ -62,63 +110,15 @@
       }
     },
     {
-      "title": "슈퍼 엘니뇨에 남미 피해 확산...곳곳에 물난리·가뭄 - YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QMFdPUzVobEFVN21IMFFxYnVDNW9kTGg1WjFndk5USmE2eFR2N09fTmhJTW1OS0xJYWpURm4yMjFzazhKME1oQmpRNkFodTBoVXdBSlVfZC1xdkd5SkE?oc=5",
-      "source": "YTN",
-      "pubDate": "Thu, 24 Dec 2026 22:24:00 GMT",
+      "title": "조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은? - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tUE1PYllOTVpJNDhGbEgtQllGWThBZ3BmSXZyS29BVHdXQzJKWDk0Yl92RzA0S1NVS2FERXpPX056ZldUTmZzZlhZSU9VUE5UVlh6Tg?oc=5",
+      "source": "매일경제",
+      "pubDate": "Thu, 24 Dec 2026 21:31:41 GMT",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "summaries": {
-        "ko": "슈퍼 엘니뇨에 남미 피해 확산...곳곳에 물난리·가뭄 - YTN",
-        "en": "슈퍼 엘니뇨에 남미 피해 확산...곳곳에 물난리·가뭄 - YTN",
-        "zh": "슈퍼 엘니뇨에 남미 피해 확산...곳곳에 물난리·가뭄 - YTN"
-      }
-    },
-    {
-      "title": "교황님들의 복음 해설: 2026년 12월 25일 주님 성탄 대축일 - Vatican News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYU84eWY1UmpBeTZCSUVjUTRaUmhsU1VSWUVEUlB0R3VORmZMb0NkVmxmOHZIbnVIMEYxTVdWbTNHaWg2b0ZmbWNReVhoR0s4U2IwdWRudEl4TjRZS3BjaTZjRjhEMlZaekY0R05SMW5HRzY5WWNoakNPbnlrNlpfRQ?oc=5",
-      "source": "Vatican News",
-      "pubDate": "Thu, 24 Dec 2026 21:58:14 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "교황님들의 복음 해설: 2026년 12월 25일 주님 성탄 대축일 - Vatican News",
-        "en": "교황님들의 복음 해설: 2026년 12월 25일 주님 성탄 대축일 - Vatican News",
-        "zh": "교황님들의 복음 해설: 2026년 12월 25일 주님 성탄 대축일 - Vatican News"
-      }
-    },
-    {
-      "title": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GbmRZU2x1MFhVVHI5RHVKXzdPZEhxZTY3V19qVzhMdWVic19RT0VRWkYtVVFSN2c5SmJEa0FybXpsVUFPbmM2azlqNTN0X01GVWl3aldzOEVTMF93djVPOTBzNTZRTmNsRDdNSkwzTHJJM2Y5X2htNTln?oc=5",
-      "source": "조선일보",
-      "pubDate": "Thu, 24 Dec 2026 07:53:06 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위 - 조선일보",
-        "en": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위 - 조선일보",
-        "zh": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위 - 조선일보"
-      }
-    },
-    {
-      "title": "李대통령, 4만명에 새해 연하장… \"모두가 잘사는 세상\" - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmt4OGMxT0JiT2M3UHQ2eXhaZFYxUEprVWVYTWFrSTczNmp1Y09HQ3BUNk93c3YzNDgtZEswYlVWZS1YRlBmY19YN0cxSnNjekFVM2xfbDFhTmhVNnVzdkJ1ZkxoR0lOeFQwU0Z1b21tckhwVEZxWmRnOVVTV3E4YXdfdVRYdkNta0FLdDhUM00?oc=5",
-      "source": "조선일보",
-      "pubDate": "Thu, 24 Dec 2026 00:15:07 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "李대통령, 4만명에 새해 연하장… \"모두가 잘사는 세상\" - 조선일보",
-        "en": "李대통령, 4만명에 새해 연하장… \"모두가 잘사는 세상\" - 조선일보",
-        "zh": "李대통령, 4만명에 새해 연하장… \"모두가 잘사는 세상\" - 조선일보"
-      }
-    },
-    {
-      "title": "[단독] 경찰, ‘조석래 생존 치료 중단’ 혐의로 서울대병원 의사 압수수색 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91WUhPRlFLbVdza1g4U1F6VkN5aGctZllLNnd5aUV0aTZicmpFYTVEVFZueFNQS0pUTWVtcUZjX0JqLVYxd0lmUnBPYXB6Snh6aEIzOWEySlRWc2RGbEk3dmpTOGNXMFd3aFhLLUZwTFFtdw?oc=5",
-      "source": "한겨레",
-      "pubDate": "Thu, 24 Dec 2026 13:14:00 GMT",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "summaries": {
-        "ko": "[단독] 경찰, ‘조석래 생존 치료 중단’ 혐의로 서울대병원 의사 압수수색 - 한겨레",
-        "en": "[단독] 경찰, ‘조석래 생존 치료 중단’ 혐의로 서울대병원 의사 압수수색 - 한겨레",
-        "zh": "[단독] 경찰, ‘조석래 생존 치료 중단’ 혐의로 서울대병원 의사 압수수색 - 한겨레"
+        "ko": "조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은? - 매일경제",
+        "en": "조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은? - 매일경제",
+        "zh": "조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은? - 매일경제"
       }
     }
   ]
